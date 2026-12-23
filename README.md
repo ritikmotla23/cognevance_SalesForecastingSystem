@@ -30,7 +30,7 @@ with model predictions evaluated for 2017 and a
 
 ## 📊 Interactive Excel Dashboard
 
-![Sales Forecasting Dashboard](images/sales_forecasting_dashboard.png)
+![Sales Forecasting Dashboard](images/sales_forecasting_dashboard11.png)
 
 The dashboard provides a consolidated view of historical
 sales performance, profitability, regional trends,
